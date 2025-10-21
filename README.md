@@ -5,7 +5,7 @@
 
 🔭 Recent work: multi-region WordPress platforms (lead routing & SEO), WooCommerce stores, custom plugin development.  
 🌱 Always learning: TypeScript, advanced CI/CD for WordPress.  
-📫 Reach me: alinyerere@gmail.com | +27 67 016 1129
+📫 Reach me: alinyerere@gmail.com 
 
 ---
 
